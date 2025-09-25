@@ -2,7 +2,7 @@
 🚗 Car Management System – Backend
 A backend system built with Java and Spring Boot for managing car records. This system provides APIs to add, update, delete, and view car details in a secure and structured way. Ideal for dealerships, rental services, or inventory management.
 
-⭐ Features
+# *⭐ Features*
 
 Add Car – Add new cars with details like Model, Brand, Year, Price, and Availability.
 
@@ -19,7 +19,7 @@ Database Integration – Uses MySQL/SQL for storing car data.
 Secure and Scalable – Modular Spring Boot architecture for easy expansion.
 
 
-🛠 Tech Stack
+# *🛠 Tech Stack*
 1. Backend – Spring Boot (Java)
 2. Database – MySQL/SQL
 3. ORM – JPA/Hibernate
